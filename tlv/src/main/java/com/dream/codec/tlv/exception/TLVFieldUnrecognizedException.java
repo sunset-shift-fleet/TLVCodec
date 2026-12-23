@@ -16,8 +16,6 @@
 
 package com.dream.codec.tlv.exception;
 
-import java.io.Serial;
-
 /**
  * Unknown field tag when decoding
  *
@@ -25,7 +23,6 @@ import java.io.Serial;
  */
 public class TLVFieldUnrecognizedException extends TLVException {
 
-    @Serial
     private static final long serialVersionUID = 7083442456586829979L;
 
     public TLVFieldUnrecognizedException(String message) {

@@ -164,8 +164,8 @@ public class ReflectionUtils {
             return type.getComponentType();
         } else if (List.class == type) {
             Type genericType = field.getGenericType();
-            if (genericType instanceof ParameterizedType parameterizedType) {
-                return (Class<?>) parameterizedType.getActualTypeArguments()[0];
+            if (genericType instanceof ParameterizedType) {
+                return (Class<?>) ((ParameterizedType) genericType).getActualTypeArguments()[0];
             }
         }
         return null;

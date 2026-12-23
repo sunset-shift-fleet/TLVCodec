@@ -16,8 +16,6 @@
 
 package com.dream.codec.tlv.exception;
 
-import java.io.Serial;
-
 /**
  * Common TLV Exception
  *
@@ -25,7 +23,6 @@ import java.io.Serial;
  */
 public class TLVException extends Exception {
 
-    @Serial
     private static final long serialVersionUID = -9135045494381222379L;
 
     public TLVException(String message) {

@@ -121,6 +121,13 @@
                     <groupId>com.github.spotbugs</groupId>
                     <artifactId>spotbugs-maven-plugin</artifactId>
                     <version>4.9.8.5</version>
+                    <dependencies>
+                        <dependency>
+                            <groupId>com.github.spotbugs</groupId>
+                            <artifactId>spotbugs</artifactId>
+                            <version>4.0.0-RC3</version>
+                        </dependency>
+                    </dependencies>
                     <configuration>
                         <outputEncoding>UTF-8</outputEncoding>
                         <sourceEncoding>UTF-8</sourceEncoding>

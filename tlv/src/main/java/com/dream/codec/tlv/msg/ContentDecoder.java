@@ -182,19 +182,19 @@ public class ContentDecoder {
             length -= lengthInfo[1];
             switch (fieldDef.getFieldType()) {
                 case BYTE:
-                    listContent.add((T) Byte.valueOf(input.readByte()));
+                    listContent.add((T) new Byte(input.readByte()));
                     length -= 1;
                     break;
                 case SHORT:
-                    listContent.add((T) Short.valueOf(input.readShort()));
+                    listContent.add((T) new Short(input.readShort()));
                     length -= 2;
                     break;
                 case INT:
-                    listContent.add((T) Integer.valueOf(input.readInt()));
+                    listContent.add((T) new Integer(input.readInt()));
                     length -= 4;
                     break;
                 case LONG:
-                    listContent.add((T) Long.valueOf(input.readLong()));
+                    listContent.add((T) new Long(input.readLong()));
                     length -= 8;
                     break;
                 case RAW:

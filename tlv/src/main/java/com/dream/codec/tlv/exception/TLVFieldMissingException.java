@@ -18,8 +18,6 @@ package com.dream.codec.tlv.exception;
 
 import com.dream.codec.tlv.annotation.TLVField;
 
-import java.io.Serial;
-
 /**
  * Required field missing exception when encoding
  *
@@ -28,7 +26,6 @@ import java.io.Serial;
  */
 public class TLVFieldMissingException extends TLVException {
 
-    @Serial
     private static final long serialVersionUID = -9020163999592586484L;
 
     public TLVFieldMissingException(String message) {
