@@ -16,6 +16,8 @@
 
 package com.dream.codec.tlv.exception;
 
+import java.io.Serial;
+
 /**
  * TLV Bean initialization exception while scanning TLV Bean packages
  *
@@ -23,6 +25,7 @@ package com.dream.codec.tlv.exception;
  */
 public class TLVInitException extends TLVException {
 
+    @Serial
     private static final long serialVersionUID = 3907520056977154773L;
 
     public TLVInitException(String message) {
